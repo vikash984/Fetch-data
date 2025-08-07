@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Crypto Market Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Crypto Market</h1>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search by name or symbol" />
+      <button onclick="searchData()">Search</button>
+      <button onclick="sortByMarketCap()">Sort by Market Cap</button>
+      <button onclick="sortByChange()">Sort by % Change</button>
+    </div>
+
+    <table id="cryptoTable">
+      <thead>
+        <tr>
+          <th>Image</th>
+          <th>Name</th>
+          <th>Symbol</th>
+          <th>Current Price</th>
+          <th>Total Volume</th>
+          <th>% Change</th>
+          <th>Market Cap</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
